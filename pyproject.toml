@@ -4,7 +4,7 @@ requires = [ "uv-build>=0.13,<0.14" ]
 
 [project]
 name = "dataplaybook"
-version = "1.2.33"
+version = "1.2.34"
 description = "Playbooks for data. Open, process and save table based data."
 readme = "README.md"
 keywords = [ "data", "excel", "generators", "mongodb", "tables" ]
